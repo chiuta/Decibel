@@ -61,7 +61,7 @@ Die Standardsprache ist Rumänisch. Die Übersetzungen ins Französische, Italie
 
 ## Lizenz
 
-Lizenz: MIT — siehe die Datei `LICENSE` im Stammverzeichnis des Repositorys
+Lizenz: Apache-2.0 — siehe die Datei `LICENSE` im Stammverzeichnis des Repositorys
 
 ## Verlauf
 

@@ -61,7 +61,7 @@ La langue par défaut est le roumain. Les traductions en français, italien, esp
 
 ## Licence
 
-Licence : MIT — voir le fichier `LICENSE` à la racine du dépôt
+Licence : Apache-2.0 — voir le fichier `LICENSE` à la racine du dépôt
 
 ## Historique
 

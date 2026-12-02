@@ -61,7 +61,7 @@ O idioma predefinido é o romeno. As traduções para francês, italiano, espanh
 
 ## Licença
 
-Licença: MIT — ver o ficheiro `LICENSE` na raiz do repositório
+Licença: Apache-2.0 — ver o ficheiro `LICENSE` na raiz do repositório
 
 ## Histórico
 

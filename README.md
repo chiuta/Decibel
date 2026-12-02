@@ -61,7 +61,7 @@ The default language is Romanian. The translations into French, Italian, Spanish
 
 ## License
 
-License: MIT — see the `LICENSE` file in the repository root
+License: Apache-2.0 — see the `LICENSE` file in the repository root
 
 ## History
 

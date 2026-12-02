@@ -61,7 +61,7 @@ El idioma predeterminado es el rumano. Las traducciones al francés, italiano, e
 
 ## Licencia
 
-Licencia: MIT — véase el archivo `LICENSE` en la raíz del repositorio
+Licencia: Apache-2.0 — véase el archivo `LICENSE` en la raíz del repositorio
 
 ## Historial
 

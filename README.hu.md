@@ -61,7 +61,7 @@ Az alapértelmezett nyelv a román. A francia, olasz, spanyol, portugál, magyar
 
 ## Licenc
 
-Licenc: MIT — lásd a `LICENSE` fájlt a tároló gyökerében
+Licenc: Apache-2.0 — lásd a `LICENSE` fájlt a tároló gyökerében
 
 ## Előzmények
 
