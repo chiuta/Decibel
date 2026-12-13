@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Robustețe: importul respinge copiile de siguranță mai mari de 20 MB și ignoră cheile/valorile nerezonabile (mesajul existent «copie invalidă»); fișierele audio peste 1,5 GB sunt refuzate cu mesajul de eroare existent, în loc să epuizeze memoria.
+- Teste: `tests/robust.test.mjs`.
+
 ## 2.3.5 — 2026-12-13
 
 - SEO: `canonical`, Open Graph, Twitter Card, JSON-LD `WebApplication`, `robots.txt` și `sitemap.xml`, `meta referrer`.
