@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "decibel",
   "name": "Decibel",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "Decibel: sonometru (ponderări A/C/Z, Fast/Slow, LAeq, Lmax, L10/L50/L90, SEL, doză de zgomot), analizor de spectru 1/3 și 1/1 de octavă, calibrare și audiogramă orientativă. Rulează local, nu trimite nimic.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 981115,
-  "sha256": "94fc3adcaea47427828584d54c00fb963c9deff3d8e0efd8d98f9dc6405df1f6",
+  "sizeBytes": 986795,
+  "sha256": "bf147590921877e7628738be31217b7652ebf20626b2f89fbf39c81d1e9ac7f8",
   "csp": {
     "present": true,
     "directives": {
