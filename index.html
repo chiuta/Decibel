@@ -8308,7 +8308,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-2Y5yVCMG/aioOyRrwDCZClgJPkTw/2pEzhfTriTJXa8=' 'sha256-qzVAZio/S/g8gicEY9ljWHEWjIJf8UiMBuYROeSPTmU=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-bzT2lzVFXuukuAnMfhiehXv8wO04YQyCWKT3geSuCDU=' 'sha256-dy/Vh1W2H+/apanLKrquTC94NYPP7LVc0dpra8ts73M=' 'sha256-r0YO5wQJOjGcpjSt+eCR7fY9a9UeeN3cs5WceyfQEdQ=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-2Y5yVCMG/aioOyRrwDCZClgJPkTw/2pEzhfTriTJXa8=' 'sha256-qzVAZio/S/g8gicEY9ljWHEWjIJf8UiMBuYROeSPTmU=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-RWHkyQTPQ0WLpaOnRabTh09YhF8P8fxeSlpKE+3z5wc=' 'sha256-dy/Vh1W2H+/apanLKrquTC94NYPP7LVc0dpra8ts73M=' 'sha256-r0YO5wQJOjGcpjSt+eCR7fY9a9UeeN3cs5WceyfQEdQ=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
 <style>
 :root{
   color-scheme:light dark;
@@ -9849,7 +9849,7 @@ function seriesOf(s, o) {            // LAeq pe ferestre egale, max. 360 puncte
 function saveSession() {
   const s = S.sess; if (!s || S.saved || s.n < 40) return false;   // sub 5 s nu se salvează
   s.place = ($('placeIn').value || '').trim();
-  const log = jget('sessions', []); log.unshift(sessionSummary(s)); jset('sessions', log.slice(0, 200));
+  const log = jget('sessions', []); log.unshift(sessionSummary(s)); jset('sessions', log);
   S.saved = true; uiButtons(); renderLog(); renderMap(); return true;
 }
 
@@ -10763,7 +10763,7 @@ function bind() {
   $('btnHpFill').addEventListener('click', () => { const v = parseFloat($('hp1k').value); if (!isFinite(v)) return; AUD_F.forEach(f => { document.querySelector('[data-hps="' + f + '"]').value = v; }); hp.flat = true; saveHp(); });
   $('btnHpSave').addEventListener('click', () => { const filled = AUD_F.filter(f => document.querySelector('[data-hps="' + f + '"]').value !== '').length; if (filled > 0 && filled < AUD_F.length) { $('hpToneState').textContent = t('hp_incomplete'); } hp.flat = hp.flat && filled === AUD_F.length && new Set(AUD_F.map(f => document.querySelector('[data-hps="' + f + '"]').value)).size === 1; saveHp(); });
   $('btnHpClear').addEventListener('click', () => { hp = {name: '', spl: {}, ret: Object.assign({}, RETSPL_DEF), flat: false, date: ''}; LS.del('hp'); renderHp(); renderAud(); });
-  $('btnAudSave').addEventListener('click', () => { const l = jget('audio', []); l.unshift(audCurrentRecord()); jset('audio', l.slice(0, 50)); $('btnAudSave').disabled = true; renderAudSaved(); });
+  $('btnAudSave').addEventListener('click', () => { const l = jget('audio', []); l.unshift(audCurrentRecord()); jset('audio', l); $('btnAudSave').disabled = true; renderAudSaved(); });
   $('btnAudCsv').addEventListener('click', () => {
     const rec = audCurrentRecord(), rows = ['ear,freq_hz,threshold_dbfs,spl_est_db,hl_est_db,note'];
     for (const ear of ['R', 'L']) AUD_F.forEach(f => { const r = rec[ear][f]; if (r) rows.push([ear, f, r.dbfs, r.spl, r.hl, r.note].map(csvCell).join(',')); });
